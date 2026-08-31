@@ -1,0 +1,6 @@
+.env
+token.txt
+
+ai310_py/
+
+__pycache__/
