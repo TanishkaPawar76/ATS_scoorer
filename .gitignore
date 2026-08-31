@@ -4,3 +4,5 @@ token.txt
 ai310_py/
 
 __pycache__/
+
+*.log
